@@ -1,5 +1,9 @@
 # Product Management System (Spring Boot + H2)
+## Cloud Deployment
 
+The project is deployed on Railway and is live at:
+
+🔗 [https://productmanagments-production.up.railway.app/](https://productmanagments-production.up.railway.app/)
 ## Requirements
 - JDK 17+
 - No database install needed (uses embedded H2)
